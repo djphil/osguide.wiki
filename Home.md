@@ -2,7 +2,7 @@
 Welcome to the OpenSim Destination Guide wiki!
 <h2>Demo</h2>
 
-![OpenSim Destination Guide v0.3](https://github.com/djphil/oguide/blob/master/img/screenshot.png?raw=true)
+![OpenSim Destination Guide v0.3](https://github.com/djphil/osguide/blob/master/img/screenshot.png?raw=true)
 
 <h2>Features</h2>
 * SQLite 3 and Mysql compatible<br />
