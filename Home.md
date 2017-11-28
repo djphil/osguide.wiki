@@ -1,0 +1,27 @@
+<h1>OpenSim Destination Guide v0.3</h1>
+Welcome to the OpenSim Destination Guide wiki!
+<h2>Demo</h2>
+
+![OpenSim Destination Guide v0.3](https://github.com/djphil/oguide/blob/master/img/screenshot.png?raw=true)
+
+<h2>Features</h2>
+* SQLite 3 and Mysql compatible<br />
+* 100 Terminals by Simulator<br />
+* Agents online counter<br />
+* Access restiction (host/uuid)<br />
+* Security logs<br />
+More coming ...
+
+<h2>Requierment</h2>
+Mysql or Sqlite 3, Php5 with curl actived, Apache<br />
+Ossl enable
+
+<h2>Download</h2>
+<a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osguide">
+<i class="glyphicon glyphicon-save"></i> GitHub</a> Source Code
+
+<h2>License</h2>
+GNU/GPL General Public License v3.0
+
+<h2>Credit</h2>
+Philippe Lemaire (djphil)
