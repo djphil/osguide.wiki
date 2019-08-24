@@ -31,9 +31,10 @@ Coming soon ...
 Only the owner of the OpenSim Destination Guide is authorised to installing images.<br />
 
 * You have to create them yourself and place them in the "img" folder.<br />
-* The names of category images are the exact names of the categories in the guide (min/maj/space must be respected).<br />
-* The names of regions images are the exact names of the regions in the guide (min/maj/space must be respected).<br />
+* The names of category images are the exact names of the categories in the guide.<br />
+* The names of regions images are the exact names of the regions in the guide.<br />
 * The recommended dimension is the same as default.jpg (700px * 400px).<br />
+* Upper/Lowercase/Space must be respected.<br />
 
 <h2>License</h2>
 GNU/GPL General Public License v3.0
