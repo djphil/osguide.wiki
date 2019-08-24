@@ -9,11 +9,13 @@ Welcome to the OpenSim Destination Guide wiki!
 ![OpenSim Destination Guide v0.3](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-03.png?raw=true)
 
 <h2>Features</h2>
+
 * SQLite 3 and Mysql compatible<br />
 * 100 Terminals by Simulator<br />
 * Agents online counter<br />
 * Access restiction (host/uuid)<br />
 * Security logs<br />
+
 More coming ...
 
 <h2>Requierment</h2>
@@ -28,7 +30,7 @@ Ossl enable
 Coming soon ...
 
 <h2>Installing Images</h2>
-Only the owner of the OpenSim Destination Guide is authorised to installing images.<br />
+<p>Only the owner of the OpenSim Destination Guide is authorised to installing images.</p>
 
 * You have to create them yourself and place them in the "img" folder.<br />
 * The names of category images are the exact names of the categories in the guide.<br />
