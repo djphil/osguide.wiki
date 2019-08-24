@@ -24,6 +24,17 @@ Ossl enable
 <a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/osguide">
 <i class="glyphicon glyphicon-save"></i> GitHub</a> Source Code
 
+<h2>Install</h2>
+Coming soon ...
+
+<h2>Installing Images</h2>
+Only the owner of the OpenSim Destination Guide is authorised to installing images.<br />
+
+* You have to create them yourself and place them in the "img" folder.<br />
+* The names of category images are the exact names of the categories in the guide (min/maj/space must be respected).<br />
+* The names of regions images are the exact names of the regions in the guide (min/maj/space must be respected).<br />
+* The recommended dimension is the same as default.jpg (700px * 400px).<br />
+
 <h2>License</h2>
 GNU/GPL General Public License v3.0
 
