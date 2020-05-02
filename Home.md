@@ -1,12 +1,12 @@
-<h1>OpenSim Destination Guide v0.3</h1>
+<h1>OpenSim Destination Guide v0.4</h1>
 Welcome to the OpenSim Destination Guide wiki!
 <h2>Demo</h2>
 
-![OpenSim Destination Guide v0.3](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-01.png?raw=true)
+![OpenSim Destination Guide v0.4](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-01.png?raw=true)
 
-![OpenSim Destination Guide v0.3](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-02.png?raw=true)
+![OpenSim Destination Guide v0.4](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-02.png?raw=true)
 
-![OpenSim Destination Guide v0.3](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-03.png?raw=true)
+![OpenSim Destination Guide v0.4](https://github.com/djphil/osguide/blob/master/img/osguide-screenshot-03.png?raw=true)
 
 <h2>Features</h2>
 
